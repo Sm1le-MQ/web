@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Каталог</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f9fc; /* Светло-синий фон */
+            color: #333; /* Темный цвет текста для контраста */
+        }
+        header {
+            background-color: #003366; /* Темно-синий фон */
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+        nav {
+            background-color: #0066cc; /* Ярко-синий фон для навигации */
+            padding: 10px;
+            text-align: center;
+        }
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 18px;
+        }
+        nav a:hover {
+            text-decoration: underline;
+        }
+        .container {
+            padding: 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .container h2 {
+            font-size: 28px;
+            color: #003366; /* Темно-синий заголовок */
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        .container p {
+            font-size: 16px;
+            color: #666; /* Серый цвет текста */
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        .car {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+            gap: 20px;
+        }
+        .car-item {
+            background-color: white;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            width: 300px;
+            padding: 20px; /* Увеличен отступ */
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            height: auto; /* Автоматическая высота, чтобы вместить больше текста */
+        }
+        .car-item:hover {
+            transform: translateY(-10px); /* Поднятие карточки при наведении */
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+        }
+        .car-item img {
+            width: 100%;
+            border-radius: 8px;
+            max-height: 200px; /* Ограничена высота изображения */
+            object-fit: cover; /* Пропорциональное заполнение */
+        }
+        .car-item h3 {
+            font-size: 20px;
+            color: #003366;
+            margin-top: 15px;
+        }
+        .car-item p {
+            font-size: 14px;
+            color: #333;
+            margin-top: 10px;
+        }
+        .car-item ul {
+            font-size: 14px;
+            color: #666;
+            margin-top: 10px;
+        }
+        footer {
+            background-color: #003366;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Каталог автомобилей</h1>
+    </header>
+    <nav>
+        <a href="index.html">Главная</a>
+        <a href="catalog.html">Каталог</a>
+        <a href="about.html">О нас</a>
+        <a href="contact.html">Контакты</a>
+    </nav>
+    <div class="container">
+        <h2>Наши автомобили</h2>
+        <p>Здесь представлен наш ассортимент автомобилей. Вы можете выбрать модель, которая лучше всего подойдет для ваших нужд.</p>
+
+        <!-- Секция с автомобилями -->
+        <div class="car">
+            <div class="car-item">
+                <img src="https://avatars.mds.yandex.net/i?id=6e91d97c373ef817c719f703e66ec433-4756639-images-thumbs&n=13" alt="Автомобиль 1">
+                <h3>Dodge Charger</h3>
+                <p>Один из самых популярных и мощных автомобилей в своем классе. Dodge Charger сочетает в себе элегантный стиль, динамичную мощность и современные технологии. Это идеальный выбор для тех, кто ценит комфорт и высокую производительность на дороге.</p>
+                <ul>
+                    <li><strong>Двигатель:</strong> 3.6L V6 / 5.7L V8 HEMI</li>
+                    <li><strong>Мощность:</strong> до 707 л.с. (в версии SRT Hellcat)</li>
+                    <li><strong>0-100 км/ч:</strong> 3.6 секунды (в версии SRT Hellcat)</li>
+                    <li><strong>Макс. скорость:</strong> 328 км/ч (в версии SRT Hellcat)</li>
+                    <li><strong>Кузов:</strong> 4 двери, седан</li>
+                    <li><strong>Трансмиссия:</strong> 8-ступенчатая автоматическая</li>
+                    <li><strong>Цена:</strong> от 3 000 000 рублей</li>
+                </ul>
+                <p>Наслаждайтесь вождением с Dodge Charger, который не только притягивает взгляды, но и обеспечивает исключительную мощность и комфорт на каждой поездке.</p>
+            </div>
+            <div class="car-item">
+                <img src="https://avatars.mds.yandex.net/i?id=f7de16a3fda8b52cd23b5942c3ea3557_l-5194885-images-thumbs&n=13" alt="Автомобиль 2">
+                <h3>Dodge Challenger</h3>
+                <p>Dodge Challenger — это автомобиль для тех, кто ищет сочетание мощи, стиля и классической американской атмосферы. Этот muscle car привлекает внимание своим агрессивным дизайном и бескомпромиссной производительностью, идеально подходя как для города, так и для трассы.</p>
+                <ul>
+                    <li><strong>Двигатель:</strong> 3.6L V6 / 5.7L V8 HEMI / 6.2L V8 Supercharged</li>
+                    <li><strong>Мощность:</strong> до 807 л.с. (в версии SRT Super Stock)</li>
+                    <li><strong>0-100 км/ч:</strong> 3.3 секунды (в версии SRT Hellcat)</li>
+                    <li><strong>Макс. скорость:</strong> 328 км/ч (в версии SRT Hellcat)</li>
+                    <li><strong>Кузов:</strong> 2 двери, купе</li>
+                    <li><strong>Трансмиссия:</strong> 8-ступенчатая автоматическая или 6-ступенчатая механическая</li>
+                    <li><strong>Цена:</strong> от 3 200 000 рублей</li>
+                </ul>
+                <p>С Dodge Challenger вы получаете не просто мощный автомобиль, но и невероятное ощущение от вождения. Будь то городской ритм или мощные заезды на трассе — Challenger никогда не подведет.</p>
+            </div>
+            <div class="car-item">
+                <img src="https://i.pinimg.com/736x/7a/b6/30/7ab6306d94c25ffa7e7ceaedec8def45.jpg" alt="Автомобиль 3">
+                <h3>Dodge Ram</h3>
+                <p>Dodge Ram — это мощный и универсальный пикап, который идеально подходит для работы и отдыха. С отличной грузоподъемностью, мощными двигателями и высокими показателями комфорта, Ram сочетает в себе силу и удобство. Это лучший выбор для тех, кто ценит производительность и функциональность на дороге и вне её.</p>
+                <ul>
+                    <li><strong>Двигатель:</strong> 3.6L V6 / 5.7L V8 HEMI / 6.7L I6 Turbo Diesel</li>
+                    <li><strong>Мощность:</strong> до 395 л.с. (в версии 5.7L V8 HEMI)</li>
+                    <li><strong>Крутящий момент:</strong> до 1080 Нм (в версии Turbo Diesel)</li>
+                    <li><strong>Грузоподъемность:</strong> до 1,500 кг</li>
+                    <li><strong>Тяговая способность:</strong> до 8,000 кг (в версии с дизельным двигателем)</li>
+                    <li><strong>Кузов:</strong> Пикап с двух- и четырёхдверными кузовами</li>
+                    <li><strong>Трансмиссия:</strong> 8-ступенчатая автоматическая</li>
+                    <li><strong>Цена:</strong> от 2 800 000 рублей</li>
+                </ul>
+                <p>Ram предлагает исключительную мощность и практичность, будучи идеальным выбором для работы, перевозки тяжёлых грузов или активного отдыха на природе. Надежность и долговечность — залог успеха этого автомобиля.</p>
+            </div>
+        </div>
+    </div>
+    <footer>
+        <p>&copy; 2025 Автосалон. Все права защищены.</p>
+    </footer>
+</body>
+</html>
